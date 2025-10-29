@@ -1,0 +1,57 @@
+{
+  "settings": {
+    "accessKey": "admin"
+  },
+  "clients": [
+    {
+      "id": "c1",
+      "name": "Familia Rossi",
+      "phone": "11-1234-5678",
+      "email": "rossi@email.com",
+      "address": "Av. Siempre Viva 123",
+      "instagram": "familia_rossi",
+      "contacts": [
+        {
+          "id": "con1",
+          "role": "Novia",
+          "name": "Maria Rossi",
+          "phone": "11-9876-5432"
+        },
+        {
+          "id": "con2",
+          "role": "Novio",
+          "name": "Juan Pérez",
+          "phone": "11-5555-4444"
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "eventTypes": [
+    {
+      "id": "et1",
+      "name": "Boda"
+    },
+    {
+      "id": "et2",
+      "name": "Quince Años"
+    },
+    {
+      "id": "et3",
+      "name": "Evento Corporativo"
+    },
+    {
+      "id": "et4",
+      "name": "Producción"
+    },
+    {
+      "id": "et5",
+      "name": "Foto Producto"
+    }
+  ],
+  "services": [],
+  "packs": [],
+  "invoices": [],
+  "suppliers": [],
+  "supplierPayments": []
+}

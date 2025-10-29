@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  ssfotos-app:
+    # Construye la imagen a partir del Dockerfile en el directorio actual
+    build: .
+    # Nombra el contenedor para una gestión más sencilla
+    container_name: ssfotos_app
+    # Reinicia el contenedor automáticamente a menos que se detenga explícitamente
+    restart: unless-stopped
+    # Mapea el puerto 8009 del host al puerto 8009 del contenedor
+    ports:
+      - "8009:8009"
+    # Monta el directorio local './data' en '/app/data' dentro del contenedor.
+    # Esto asegura que el archivo db.json persista entre reinicios del contenedor.
+    # ¡IMPORTANTE! Asegúrate de que exista una carpeta 'data' con 'db.json' en la raíz de tu proyecto.
+    volumes:
+      - ./data:/app/data
+    # Establece variables de entorno para el contenedor
+    environment:
+      - NODE_ENV=production
