@@ -2,6 +2,9 @@ version: '3.8'
 
 services:
   ssfotos-app:
+    # Le damos un nombre y una etiqueta a la imagen que se va a construir.
+    # CasaOS usará esto para rellenar los campos de la interfaz.
+    image: ssfotos-app:latest
     # Construye la imagen a partir del Dockerfile en el directorio actual
     build: .
     # Nombra el contenedor para una gestión más sencilla
@@ -13,7 +16,6 @@ services:
       - "8009:8009"
     # Monta el directorio local './data' en '/app/data' dentro del contenedor.
     # Esto asegura que el archivo db.json persista entre reinicios del contenedor.
-    # ¡IMPORTANTE! Asegúrate de que exista una carpeta 'data' con 'db.json' en la raíz de tu proyecto.
     volumes:
       - ./data:/app/data
     # Establece variables de entorno para el contenedor
